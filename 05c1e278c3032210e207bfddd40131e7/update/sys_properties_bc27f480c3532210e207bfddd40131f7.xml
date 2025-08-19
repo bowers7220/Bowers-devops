@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>Car wash request activity formatter fields</description>
+        <ignore_cache>false</ignore_cache>
+        <is_private>false</is_private>
+        <name>glide.ui.x_9392_car_wash_car_wash_request_activity.fields</name>
+        <read_roles/>
+        <suffix>x_9392_car_wash</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-06 14:14:57</sys_created_on>
+        <sys_id>bc27f480c3532210e207bfddd40131f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>glide.ui.x_9392_car_wash_car_wash_request_activity.fields</sys_name>
+        <sys_package display_value="Car Wash" source="x_9392_car_wash">05c1e278c3032210e207bfddd40131e7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_update_name>sys_properties_bc27f480c3532210e207bfddd40131f7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-06 14:14:57</sys_updated_on>
+        <type>string</type>
+        <value>assigned_to,cmdb_ci,state,impact,priority,opened_by,work_notes,comments,*Attachments*,active</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="delete_multiple" query="documentkey=bc27f480c3532210e207bfddd40131f7"/>
+</record_update>

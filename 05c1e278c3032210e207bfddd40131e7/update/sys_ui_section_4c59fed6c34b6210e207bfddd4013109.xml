@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="4c59fed6c34b6210e207bfddd4013109" sys_domain="global" table="x_9392_car_wash_car_wash_request" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-01 16:43:51</sys_created_on>
+            <sys_id>8d49e392c38f6210e207bfddd4013114</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_9392_car_wash_car_wash_request" sys_domain="global" view="Default view">4c59fed6c34b6210e207bfddd4013109</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-01 16:43:51</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>car_size</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-01 16:43:51</sys_created_on>
+            <sys_id>0549e392c38f6210e207bfddd4013115</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_9392_car_wash_car_wash_request" sys_domain="global" view="Default view">4c59fed6c34b6210e207bfddd4013109</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-01 16:43:51</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>car_type</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-01 16:43:51</sys_created_on>
+            <sys_id>8949e392c38f6210e207bfddd4013115</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_9392_car_wash_car_wash_request" sys_domain="global" view="Default view">4c59fed6c34b6210e207bfddd4013109</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-01 16:43:51</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_lane</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-01 16:43:51</sys_created_on>
+            <sys_id>0149e392c38f6210e207bfddd4013116</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_9392_car_wash_car_wash_request" sys_domain="global" view="Default view">4c59fed6c34b6210e207bfddd4013109</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-01 16:43:51</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-01 16:43:51</sys_created_on>
+            <sys_id>9549e392c38f6210e207bfddd4013116</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_9392_car_wash_car_wash_request" sys_domain="global" view="Default view">4c59fed6c34b6210e207bfddd4013109</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-01 16:43:51</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>state</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-01 16:43:51</sys_created_on>
+            <sys_id>1d49e392c38f6210e207bfddd4013116</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_9392_car_wash_car_wash_request" sys_domain="global" view="Default view">4c59fed6c34b6210e207bfddd4013109</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-01 16:43:51</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>priority</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-01 16:43:51</sys_created_on>
+            <sys_id>9149e392c38f6210e207bfddd4013117</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_9392_car_wash_car_wash_request" sys_domain="global" view="Default view">4c59fed6c34b6210e207bfddd4013109</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-01 16:43:51</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assigned_to</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-01 16:43:51</sys_created_on>
+            <sys_id>1949e392c38f6210e207bfddd4013117</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_9392_car_wash_car_wash_request" sys_domain="global" view="Default view">4c59fed6c34b6210e207bfddd4013109</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-01 16:43:51</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_customer</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-01 16:43:51</sys_created_on>
+            <sys_id>9d49e392c38f6210e207bfddd4013117</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_9392_car_wash_car_wash_request" sys_domain="global" view="Default view">4c59fed6c34b6210e207bfddd4013109</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-01 16:43:51</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_9392_car_wash_car_wash_request</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-01 13:14:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4c59fed6c34b6210e207bfddd4013109</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_9392_car_wash_car_wash_request</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Car Wash" source="x_9392_car_wash">05c1e278c3032210e207bfddd40131e7</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+            <sys_update_name>sys_ui_section_4c59fed6c34b6210e207bfddd4013109</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-01 13:14:20</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

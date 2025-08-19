@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="car_type" table="x_9392_car_wash_car_wash_request" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>car_type</element>
+            <name>x_9392_car_wash_car_wash_request</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-29 17:29:43</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>car_type</sys_name>
+            <sys_package display_value="Car Wash" source="x_9392_car_wash">05c1e278c3032210e207bfddd40131e7</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+            <sys_update_name>sys_choice_x_9392_car_wash_car_wash_request_car_type</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-29 17:29:43</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>small</dependent_value>
+            <element>car_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Compact</label>
+            <language>en</language>
+            <name>x_9392_car_wash_car_wash_request</name>
+            <sequence>100</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-29 17:29:43</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-29 17:31:35</sys_updated_on>
+            <value>compact</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>small</dependent_value>
+            <element>car_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Coupe</label>
+            <language>en</language>
+            <name>x_9392_car_wash_car_wash_request</name>
+            <sequence>200</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-29 17:29:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-29 17:30:03</sys_updated_on>
+            <value>coupe</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>medium</dependent_value>
+            <element>car_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Sedan</label>
+            <language>en</language>
+            <name>x_9392_car_wash_car_wash_request</name>
+            <sequence>300</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-29 17:30:07</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-29 17:30:21</sys_updated_on>
+            <value>sedan</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>medium</dependent_value>
+            <element>car_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Coupe</label>
+            <language>en</language>
+            <name>x_9392_car_wash_car_wash_request</name>
+            <sequence>400</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-29 17:30:26</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-29 17:30:38</sys_updated_on>
+            <value>coupe</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>medium</dependent_value>
+            <element>car_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>SUV</label>
+            <language>en</language>
+            <name>x_9392_car_wash_car_wash_request</name>
+            <sequence>500</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-29 17:30:41</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>4</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-29 17:31:41</sys_updated_on>
+            <value>suv</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>large</dependent_value>
+            <element>car_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Sedan</label>
+            <language>en</language>
+            <name>x_9392_car_wash_car_wash_request</name>
+            <sequence>600</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-29 17:30:55</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-29 17:31:05</sys_updated_on>
+            <value>sedan</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>large</dependent_value>
+            <element>car_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>SUV</label>
+            <language>en</language>
+            <name>x_9392_car_wash_car_wash_request</name>
+            <sequence>700</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-29 17:31:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-29 17:31:19</sys_updated_on>
+            <value>suv</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>large</dependent_value>
+            <element>car_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Truck</label>
+            <language>en</language>
+            <name>x_9392_car_wash_car_wash_request</name>
+            <sequence>800</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-29 17:31:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-29 17:31:44</sys_updated_on>
+            <value>truck</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

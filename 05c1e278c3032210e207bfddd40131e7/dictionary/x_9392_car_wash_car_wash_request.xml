@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="dd52aeb8c3032210e207bfddd4013180" extends="task" label="Car wash request" max_length="40" name="x_9392_car_wash_car_wash_request" type="collection">
+        <element attributes="encode_utf8=false" label="Customer" max_length="32" name="u_customer" reference="sys_user" type="reference"/>
+        <element attributes="encode_utf8=false" label="Lane" max_length="32" name="u_lane" reference="x_9392_car_wash_car_wash_lane" type="reference"/>
+        <element choice="1" label="Car size" max_length="40" name="car_size" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Small" sequence="100" value="small"/>
+                <element inactive_on_update="false" label="Medium" sequence="200" value="medium"/>
+                <element inactive_on_update="false" label="Large" sequence="300" value="large"/>
+            </choice>
+        </element>
+        <element choice="1" dependent="car_size" dependent_on_field="car_size" label="Car Type" max_length="40" name="car_type" type="choice" use_dependent_field="true">
+            <choice>
+                <element dependent_value="large" inactive_on_update="false" label="Sedan" sequence="600" value="sedan"/>
+                <element dependent_value="large" inactive_on_update="false" label="Truck" sequence="800" value="truck"/>
+                <element dependent_value="medium" inactive_on_update="false" label="SUV" sequence="500" value="suv"/>
+                <element dependent_value="small" inactive_on_update="false" label="Compact" sequence="100" value="compact"/>
+                <element dependent_value="medium" inactive_on_update="false" label="Sedan" sequence="300" value="sedan"/>
+                <element dependent_value="medium" inactive_on_update="false" label="Coupe" sequence="400" value="coupe"/>
+                <element dependent_value="large" inactive_on_update="false" label="SUV" sequence="700" value="suv"/>
+                <element dependent_value="small" inactive_on_update="false" label="Coupe" sequence="200" value="coupe"/>
+            </choice>
+        </element>
+        <element label="Notes" max_length="400" name="notes" type="string"/>
+    </element>
+</database>

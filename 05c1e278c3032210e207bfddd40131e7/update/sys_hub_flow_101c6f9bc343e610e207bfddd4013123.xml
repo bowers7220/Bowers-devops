@@ -1,0 +1,610 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>car_wash_lane_approval</internal_name>
+        <label_cache>[{"name":"{{static.6b53eaf8c3032210e207bfddd401315d}}","label":"Carwash supervision","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"e2335c06-3629-4be4-b92c-72106633f761":["approval_conditions"]}},{"name":"Updated_1.current","label":"Trigger - Record Updated➛Car wash request Record","reference":"x_9392_car_wash_car_wash_request","reference_display":"Car wash request","type":"reference","base_type":"reference","usedInstances":{"e2335c06-3629-4be4-b92c-72106633f761":["record"],"b158fb48-819d-420c-a1e9-8f2589005d2a":["record"],"8f1aa3f7-13c8-48c7-ba0b-9c1e150a549b":["record"]},"attributes":{}},{"name":"Updated_1.current.car_size","label":"Trigger - Record Updated➛Car wash request Record➛Car size","reference":"","reference_display":"Car size","type":"choice","base_type":"choice","parent_table_name":"x_9392_car_wash_car_wash_request","column_name":"car_size","choices":[{"label":"-- None --","used":false,"image":"","reference":false,"rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"label":"Small","image":"","reference":false,"rawLabel":"Small","selected":false,"missing":false,"value":"small","parameters":{"name":"x_9392_car_wash_car_wash_request","dependent_values":[""]}},{"used":false,"label":"Medium","image":"","reference":false,"rawLabel":"Medium","selected":false,"missing":false,"value":"medium","parameters":{"name":"x_9392_car_wash_car_wash_request","dependent_values":[""]}},{"used":false,"label":"Large","image":"","reference":false,"rawLabel":"Large","selected":false,"missing":false,"value":"large","parameters":{"name":"x_9392_car_wash_car_wash_request","dependent_values":[""]}}],"usedInstances":{"a1edd9fd-3689-44ec-8745-12e4b3a9b5b6":["condition"]}},{"name":"e2335c06-3629-4be4-b92c-72106633f761.approval_state","label":"2 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"e0a3ff97-c649-41d1-9ddd-8af2c06e949e":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Updated_1.current.sys_id","label":"Trigger - Record Updated➛Car wash request Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_9392_car_wash_car_wash_request","column_name":"sys_id","usedInstances":{"abe88c0b-e93e-422b-b12f-dbefd5c57e81":["record_id"]}}]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>Car Wash Lane Approval</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-04 19:30:00</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>101c6f9bc343e610e207bfddd4013123</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Car Wash Lane Approval</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Car Wash" source="x_9392_car_wash">05c1e278c3032210e207bfddd40131e7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_update_name>sys_hub_flow_101c6f9bc343e610e207bfddd4013123</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-05 15:21:38</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=101c6f9bc343e610e207bfddd4013123"/>
+    <sys_variable_value action="delete_multiple" query="document_key=101c6f9bc343e610e207bfddd4013123"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=101c6f9bc343e610e207bfddd4013123"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=101c6f9bc343e610e207bfddd4013123^sys_idNOT IN181c6f9bc343e610e207bfddd4013125"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>101c6f9bc343e610e207bfddd4013123</id>
+        <name>Car Wash Lane Approval</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-04 19:30:00</sys_created_on>
+        <sys_id>181c6f9bc343e610e207bfddd4013125</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-04 19:30:00</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=181c6f9bc343e610e207bfddd4013125"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=101c6f9bc343e610e207bfddd4013123^sys_idNOT IN6c2e6fdfc343e610e207bfddd4013120,a02e2353c383e610e207bfddd40131d4,e82e2353c383e610e207bfddd40131d7"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Car Wash Lane Approval">101c6f9bc343e610e207bfddd4013123</model>
+        <model_id>101c6f9bc343e610e207bfddd4013123</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_101c6f9bc343e610e207bfddd4013123</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-04 19:39:02</sys_created_on>
+        <sys_id>6c2e6fdfc343e610e207bfddd4013120</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-04 19:39:02</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=6c2e6fdfc343e610e207bfddd4013120"/>
+    <sys_complex_object action="INSERT_OR_UPDATE">
+        <label/>
+        <name>FDCollection</name>
+        <namespace>FlowDesigner</namespace>
+        <scope_name>global</scope_name>
+        <serialized_content>{"FlowDesigner:FDCollection":{"$COCollectionField":[{"FDChangeDetails":{"previous_display_value":"String","previous_display_value.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Previous Display Value\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\"}"},"previous_value":"String","previous_value.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Previous Value\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\"}"},"current_display_value":"String","current_display_value.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Current Display Value\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\"}"},"current_value":"String","current_value.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Current Value\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\"}"},"field_name":"String","field_name.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Field Name\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\"}"}}}],"$COCollectionField.$type_facets":{"SimpleMapFacet":"{\"pwd2droppable\":\"true\",\"default_value\":\"\",\"label\":\"Changed Fields\",\"mandatory\":\"false\",\"child_name\":\"FDChangeDetails\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FDCollection\",\"child_label\":\"FDChangeDetails\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_type\":\"object\",\"order\":\"100\",\"max_length\":\"4000\"}"},"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FDCollection.$type_facets":{"SimpleMapFacet":"{\"pwd2droppable\":\"true\",\"default_value\":\"\",\"label\":\"Changed Fields\",\"mandatory\":\"false\",\"child_name\":\"FDChangeDetails\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FDCollection\",\"child_label\":\"FDChangeDetails\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_type\":\"object\",\"order\":\"100\",\"max_length\":\"4000\"}"}}</serialized_content>
+        <sys_class_name>sys_complex_object</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2019-06-13 23:19:20</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path/>
+        <sys_id>f4f014150f023300ecf0cc52ff767eed</sys_id>
+        <sys_mod_count>101</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Flow Designer Designer Model" source="com.glide.hub.designer_backend.model">b6aa5c639824221055904c91e2b65426</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Global">global</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2020-09-28 05:06:11</sys_updated_on>
+        <type>complex_object_collection</type>
+    </sys_complex_object>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Car Wash Lane Approval">101c6f9bc343e610e207bfddd4013123</model>
+        <model_id>101c6f9bc343e610e207bfddd4013123</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_101c6f9bc343e610e207bfddd4013123</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-04 19:39:02</sys_created_on>
+        <sys_id>a02e2353c383e610e207bfddd40131d4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-04 19:39:02</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a02e2353c383e610e207bfddd40131d4"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Car Wash Lane Approval">101c6f9bc343e610e207bfddd4013123</model>
+        <model_id>101c6f9bc343e610e207bfddd4013123</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_101c6f9bc343e610e207bfddd4013123</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-04 19:39:02</sys_created_on>
+        <sys_id>e82e2353c383e610e207bfddd40131d7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-04 19:39:02</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e82e2353c383e610e207bfddd40131d7"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=101c6f9bc343e610e207bfddd4013123"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=101c6f9bc343e610e207bfddd4013123"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=101c6f9bc343e610e207bfddd4013123^sys_idNOT INe42e2353c383e610e207bfddd40131fc"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Car Wash Lane Approval">101c6f9bc343e610e207bfddd4013123</flow>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-04 19:39:02</sys_created_on>
+        <sys_id>e42e2353c383e610e207bfddd40131fc</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-05 13:46:12</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=101c6f9bc343e610e207bfddd4013123^sys_idNOT IN0af627e7c3872a10e207bfddd4013103,4ef627e7c3872a10e207bfddd4013104,e82e6353c383e610e207bfddd4013100"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Car Wash Lane Approval">101c6f9bc343e610e207bfddd4013123</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>e0a3ff97-c649-41d1-9ddd-8af2c06e949e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-05 13:46:12</sys_created_on>
+        <sys_id>0af627e7c3872a10e207bfddd4013103</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-05 13:46:12</sys_updated_on>
+        <ui_id>b158fb48-819d-420c-a1e9-8f2589005d2a</ui_id>
+        <values>H4sIAAAAAAAA/+1U204bMRD9FcvP6WovQEl4qkBIfShIlPJCYOVdT4glr3exvYE02n/veO1NwqU0QkhVpeYhyYzncs7M0VyvqOB0QveAx8k4OSizJMvSOE4P95LiICuSlGcMIKEjqlgFGKmhrDVHe8Fk6xyr1Y+GMws8T6Ky1RqU7Tp858I0ki2vQhh6yrmQHN/p5PpmRBumsaIFTSerZ0922UAuWQESE0/qsq2wKPl6gjV2RTtkXwxwn8N3PdDmoXounBOfHJ4kHlF4tKA4YLsZkwZGtGIKadZ6SSdWt+jQwPi5kst1xFwo65lW7NGIn1h/L3ZxM0BqZZjC2szDhIbh1KKE88aKWnmPZYUcJlfLtlJnnoKbLcxYK+3WbFuD9aBxkB0Ij3D2fV4/XAz9ToXq2QW0si6ZXFvMWi2K1oJx6wAJ/VAq1jRC3eWNrheiT0YoVXQn0Yhmsn7AnkbcqYiVDneEA2LRKfpPevcV08KR+IZlMLnryef3revraQTAec+5J5z3i8JQU2rR2C9YeAEBZjcKci323xJAOd7se6vmRrKP+Tgbp3nJdP7AzHzzR8N9C8a+VO8x08RFkE3E+9R86fCQM49nVy5Pkn/DLej5iS/Ief/D5Hz4l+QcEP1jev6TiuP0zTO2teleuGZLwcbixZ22cZzx9BYpOHbG2zP+yTcF/lLHO+e9U91QYTcLxPcb7cxzKHAqQHLzCvFB3qFBvggN1hf7wzSeHMT95//h/pDD7Ql5X6+eIDr3/61IXL0m1fI4hBMv0v4n/ey/j6bqlQB6OYfhTJM5M6QAUASJ4CiAR8Q9l+6cCynxjThNLImpcQpTiiU12FarrdZHSNgwzF1vreu6m185aW1dOgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Car Wash Lane Approval">101c6f9bc343e610e207bfddd4013123</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>8831de2a-9a85-4038-9c02-e58f50c09aa5</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-05 13:46:12</sys_created_on>
+        <sys_id>4ef627e7c3872a10e207bfddd4013104</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-05 13:48:55</sys_updated_on>
+        <ui_id>8f1aa3f7-13c8-48c7-ba0b-9c1e150a549b</ui_id>
+        <values>H4sIAAAAAAAA/+1UXU/bMBT9K1aeuyhpCqPlaQIh7WEgMeAFWOTGN9SbYwd/tGRV//uuE6ctMFiFkKZJq6o2vr4f59x7cq+XEWfRJBoBS9Jxul9kaZYNk2R4MEqn+9k0HbKMAqTRIJK0AvTUUCjN8DynwnnDcnlZM2qB5WlcOK1B2tUK7xk3taDNVXBDSzHjguF9NLm+HUQ11ZjRgo4myydXtqkhF3QKAgOPVeEqTEo+H2OOXdH20ec93KfwfQ08s5A9596IVx5PmgwieLAgGWC5kgoDg6iiEmkq3UQTqx0aNFB2JkWz9phxaTumFX0w/CfmHyXerwSkVoQurI956FDfHMULOKstV7KzWDoVfeeUcJU87Sj43kJJnbBbvXUG80HtIXsQHcLy60wtzvt6J1y27AJaoQoq1idqreZTZ8H4cYCAtikVrWsu7/JaqzlvgxFKFd8JPMSlUAusafidjGnhccfYIBqfoP24NV9RzT2JL5gGg1ct+fze+bodjQA4bzm3hPN2UOhqCs1r+wkTzyHAXA2CXKd7rwmgGG/mvZVzI9mHfJyNh3lBdb6gZrZ50HDvwNjn6j2imngPsvF4m5ovPB5y2uHZlcuj4Be4BT0/sgU5772bnA/+kpwDon9Mz39ScTJ8dY1tTboVrtlSsLG4cW9ckmRs9A0peHamO5fsQ1cU2HMd7xz3RnVDhdUskK7eYGeefYITDoKZ3xDv5R0K5PNQYL2x303j6X7Sfv4v7ndZ3B2hztaqJ4jOP7/miaPXpGqOgjvpRNr+DT92v4c38iWHS1kqbZ1EqYiGLAC/GohUlrT71yqCnSkAGFlwOyN2BqToV/x3NY3JxYzKH4ZgFtIop4nzI8C3RzJsa7yur8E6LbdwHmJ3DJ0DW494tVrd/gI01yXlZwkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Car Wash Lane Approval">101c6f9bc343e610e207bfddd4013123</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id>a1edd9fd-3689-44ec-8745-12e4b3a9b5b6</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-04 19:39:02</sys_created_on>
+        <sys_id>e82e6353c383e610e207bfddd4013100</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-05 13:46:12</sys_updated_on>
+        <ui_id>e2335c06-3629-4be4-b92c-72106633f761</ui_id>
+        <values>H4sIAAAAAAAA/+1Y32+jOBD+VyKe05yBQEjeqqt62tPdrdR296WpkLGHxidiWDBtcyj/+43BBJq0bNTNqberfanq8fz4ZvzNYOe2sgS3FtYsiB2Yzx0S2YS4hAQeI4ELkTvzZy5lxBpbkq4BNXNgac5x/UCTUguq6lPGqQIe2hNW5jlItd3iPhdFltDNZ6OGErYSCcd9a3F7N7YymqNHBbm1qPa21CaDMKERJGh4kbJyjU5HHy7Qx7FoW+urFu4+fB0D19x4D4UW4pbGQ8YWPCmQHDBaTJMCxtaaSswyzTfWQuUlCnKg/KNMNjuNlZCqSXRNnwrxD7p3Ha0XA2bGTBF2y9AUqK1NKhh8zJRIZSNRNErawqVJuZZ/NRno0kJMy0T1SlsW6A8yDVmDaBDG16v08aqNdylknZxBm6SMJrsVVSoXUamg0KcBCdQ1WdMsE/I+zPL0QdTGCGU9uU9wMYmT9BFjFuJeTijTuCdYIDq5RPlFLf5Mc6GT+BPdoPG2Tj78Uuq4TRoGcFjn3CSMWgXLRabO0ecDGITbsSFqxAaPnnUn3bjrePoUzt25EzKah4+0WHX/5PClhEIdUvZXmo+0xqjTeBuFbzSUUX1+46PTeGZ8mJbhb70MZePa0Ncepq+RHMPfgLwPfw2i74zAX+MuTH3Xwz+z2CW2Y5MA/CBgc0JZ4Pve1O0OGeMhYpogN2mBvjsWn3CwXmPF5H3LyCPAtYbnBt3oqkX3KmzD0qINZRjqnIyhtv+dUrQUN3u1aSR/7J/Of8NlHe6TFDjXPujT953In5OAn/GYRGfTwPXOKANyBr7tgcd95tnuN/Of2ENDjwcvECkWkPQvG+3GYRv0dt7WDpc61LMhfQTeg5a4NIBfS8Q0RL3cG9una4qAkHfqih/34sEGyQC94f13WuZygLvhShT1kb7K4Z7Gqbh8BPzW+PcG/z6V99MaYLL7k8n/YyZPvUEqwAvTi6WSC42v6PG5mXlQnMvNb7dVVSiqBJv4kecCjQPmEtfBewQ4ZBbFnPMpsV3b49vt3SHxv8XV2zqku8OUCRRtlxxRmt3D0tgNlsr0SHcvMkamT6aneme+X5v8mDd1NsiDeN6dOy+xHFT1H5rV0mpALq3F0pKphKU1XlpaK9SEqMWogeB2G7WsqrbbRlLm1Diwe8vOmtNNUWsWbAUcSVVLn0kaphv5KX+PuTYBRheI+5cb0fvGfL1qux91ysb+xUK2j4Y2k6Zyov+F8U72hZn+bJy9Z0G4u0rjBwVH0Ju76e5fOECHeV4UAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=101c6f9bc343e610e207bfddd4013123^sys_idNOT IN37ccb327c30b2a10e207bfddd40131b7"/>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Car Wash Lane Approval">101c6f9bc343e610e207bfddd4013123</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id/>
+        <subflow display_value="car wash fulfiller">b5f9b323c30b2a10e207bfddd401316f</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/41RXWsbMRD8K0FPDZyP+3Ic+y1gUgxtA0mdlxAOfaxsgU6n6CQnV+P/3tXd2dDSQh53NDs7M3o5EiXIishcLllZlLzMWEHzDIpswaQQosryMl/kJCGGNoBMB7x1osathByoDhE7HrdWUA+izlMenAPj067vkHQ6IU2ozmraP3+OzfdKCwTJ6uU1IZY6vOvBkdXxryffW6g1ZaBR9Knvrjbrqy9ft5v1Nap8NtV5/3GIhRL/ThpvIRTVcUI4GsoTAh8ejAA8JqnuICENNZitdT1ZeRcQcEDFg9H9hbFXxqMUidyPTv1C3bKIPAkYjcP4dhnrqb0R5vtWcXiwXrVmRDxletrhrQ6N+TG6j72DpEH7c++IhA71wEbL0cTkSD7t2/fH88F7ZYZ006NuOdWXiXrvFAseuvgfQf38o5dx/vafLwENDZ6tG2qtMrvauvaghlPovEl3GodU6vYdLXZqZ1LKY8wU+6TpPeLrAX6mTsXM31EGl+PVrVFvATbxy5dLQat5Uc0KztisYvPFjN3KcraYlzcVvykzWTByGvqt30JMNjY1dVKPtSKh405Zf4cWDjDFP73+Blnb4OMvAwAA</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-05 15:21:38</sys_created_on>
+        <sys_id>37ccb327c30b2a10e207bfddd40131b7</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-05 15:21:38</sys_updated_on>
+        <ui_id>abe88c0b-e93e-422b-b12f-dbefd5c57e81</ui_id>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=101c6f9bc343e610e207bfddd4013123^sys_idNOT IN2c2e2353c383e610e207bfddd40131fe,2d97232bc3872a10e207bfddd40131f8,4af627e7c3872a10e207bfddd4013102"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">ac2e2353c383e610e207bfddd40131fd</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Car Wash Lane Approval">101c6f9bc343e610e207bfddd4013123</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-04 19:39:02</sys_created_on>
+        <sys_id>2c2e2353c383e610e207bfddd40131fe</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-05 15:21:38</sys_updated_on>
+        <ui_id>a1edd9fd-3689-44ec-8745-12e4b3a9b5b6</ui_id>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8FYNnQdAjMhrfghQBCrQN0KS5tIGwIlc2UYpUScqOa/jfu9TDMVK7L/TYmzjL3Z0ZDrRjpvNt5929uXJOLjVbfHqMmNQBo+8d09AgWzButJBeGl32QMTWoLpQuAY7c/IbzqSbKbDLUBPStQq2Dz+5wldSCYvjvhYsTfVo2WL3ouS3LZYKKlQ06c5bqZfULgWd6gTq9JKnPM/meZYk2auLtJrnVZqJHBByujc1Xk/0Z297JDqrK+wj3E2bjBWBVppEDJ88aoG0ugblMGINaAHe2O0BsQjiVqtnYCW1p3EsXH4KJrBFVhThYo2kkeNQPBzL0bsB5isjOd62geCAeKjU2MON6hr9ftARXMcaOuUn1wnpHM3DNpAOLEZK9d3KbD5MC2+k7gWORWU4qMMJPNlQdR5deBhU2NCgsoG2JXPK1pq17JuJSxMvFR3iWpkNLQ1ZioEH4jF5BPEN4a97+AGsDCre0RhqHmhW4CQv+9zROG9Jwr63pfzaBUKDwFFKObhBFxy3svVXtGeNI+t99GNoj/K6231siRCKMo15Z8kDH3OwZXib/f5zlyS5OJPjP2n9F/m+hKIu0qQ4ne+L+al8n0j2+VBnvwh1eIbfzHSSJP9DfRxq6cohnKO2fvlfZ/oxBHjY4IbcCOTSEZH7gL2Z/tehsKUASH4MbYz9EiQ8Y/vvEF1VZfkFAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6997232bc3872a10e207bfddd40131f8</block>
+        <comment/>
+        <connected_to>a1edd9fd-3689-44ec-8745-12e4b3a9b5b6</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Car Wash Lane Approval">101c6f9bc343e610e207bfddd4013123</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-05 13:48:55</sys_created_on>
+        <sys_id>2d97232bc3872a10e207bfddd40131f8</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-05 15:21:38</sys_updated_on>
+        <ui_id>8831de2a-9a85-4038-9c02-e58f50c09aa5</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">42f627e7c3872a10e207bfddd4013102</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Car Wash Lane Approval">101c6f9bc343e610e207bfddd4013123</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>a1edd9fd-3689-44ec-8745-12e4b3a9b5b6</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-05 13:46:12</sys_created_on>
+        <sys_id>4af627e7c3872a10e207bfddd4013102</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-05 15:21:38</sys_updated_on>
+        <ui_id>e0a3ff97-c649-41d1-9ddd-8af2c06e949e</ui_id>
+        <values>H4sIAAAAAAAA/+1UTW/bMAz9K4PPjiHbsbvkFmwoMGBbgbXoZSsMWqITYbLlSXLaLMh/H+WPNFgTbBh63M16FMn3qEfvA925tnP2Tq+slesmWH59CAPZeIy+90EDNQbLgOtGSCd1U/RAGGxBdT6walujtygIEtK2Cnb3LyN8I5UwOFZvwVANhyZY7n8LuV2LhYISFRW4dUY2a0qXgk4Vgype8JinSZ4mjCVv53GZp2WciBQQUro3Jb6byL752CPhRRW+H+F26qSN8LRiFgb45LARRH9ZgbIYBjU0Apw2uyNiEMRNo56BjWwclQv85Scrf1LtJMv8xQpJI8cheDwW48gGmG+05HjTeoID4qBUYw7Xqqubz4MOP2ysoFNuGjYhnaV62HrSnsVIqbrd6McvU8Nr2fQCx6DSHNTxBI7GUHYOrX8YVFhToaKGtqXhFP4xZZ9MXOporegQVUo/UlPvnAi4Jx7RjCC6Jvx9D9+DkV7FJypDyQPNEqzkRe8yKucMSTj0Yyl+dJ7QIHCUUgzToAuWG9m6FfXZ4sj6EL606Ik793tM0jTjLJ+lebKYzUucz8pFwmdXSczyPE2rqzyOoLcqqMI6cHg4fOsYSwVctPZrlX2NvVhAVmUxy87vxTw/txdnNuLyMiR/WAb/fH+5C4yx/8twugzSFoOpR21983/ehQdv/KGDHXwjkEtLRO489mH6q/vAjgwg+Sn0qM13L+EZO/wCpi9+Xh8GAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=101c6f9bc343e610e207bfddd4013123"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=101c6f9bc343e610e207bfddd4013123"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_101c6f9bc343e610e207bfddd4013123</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-04 19:39:02</sys_created_on>
+        <sys_id>2c2e2353c383e610e207bfddd40131d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Car Wash" source="x_9392_car_wash">05c1e278c3032210e207bfddd40131e7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-04 19:39:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_101c6f9bc343e610e207bfddd4013123</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-04 19:39:02</sys_created_on>
+        <sys_id>e82e2353c383e610e207bfddd40131d6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Car Wash" source="x_9392_car_wash">05c1e278c3032210e207bfddd40131e7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-04 19:39:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_101c6f9bc343e610e207bfddd4013123</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-04 19:39:02</sys_created_on>
+        <sys_id>ec2e2353c383e610e207bfddd40131d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Car Wash" source="x_9392_car_wash">05c1e278c3032210e207bfddd40131e7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-04 19:39:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_101c6f9bc343e610e207bfddd4013123"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_101c6f9bc343e610e207bfddd4013123"/>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=101c6f9bc343e610e207bfddd4013123"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=101c6f9bc343e610e207bfddd4013123"/>
+</record_update>

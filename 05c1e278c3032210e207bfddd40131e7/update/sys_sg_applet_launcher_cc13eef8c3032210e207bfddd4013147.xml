@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_applet_launcher">
+    <sys_sg_applet_launcher action="INSERT_OR_UPDATE">
+        <access_control_type>user_roles</access_control_type>
+        <active>true</active>
+        <available_offline>false</available_offline>
+        <header_button/>
+        <header_titles/>
+        <hide_empty_sections>true</hide_empty_sections>
+        <name>Car Wash</name>
+        <required_roles>x_9392_car_wash.customer,x_9392_car_wash.supervisor,x_9392_car_wash.fulfiller,x_9392_car_wash.support</required_roles>
+        <search_config/>
+        <sys_class_name>sys_sg_applet_launcher</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-07-27 19:46:14</sys_created_on>
+        <sys_id>cc13eef8c3032210e207bfddd4013147</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Car Wash</sys_name>
+        <sys_package display_value="Car Wash" source="x_9392_car_wash">05c1e278c3032210e207bfddd40131e7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_update_name>sys_sg_applet_launcher_cc13eef8c3032210e207bfddd4013147</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-07-27 19:46:14</sys_updated_on>
+        <title>Car Wash</title>
+    </sys_sg_applet_launcher>
+</record_update>

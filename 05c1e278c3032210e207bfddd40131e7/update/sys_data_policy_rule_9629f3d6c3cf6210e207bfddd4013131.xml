@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_data_policy_rule">
+    <sys_data_policy_rule action="INSERT_OR_UPDATE">
+        <disabled>true</disabled>
+        <field>u_lane</field>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_data_policy_rule</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-01 17:53:38</sys_created_on>
+        <sys_data_policy display_value="Set Fields to Read Only Once State is not Pending">0ff8ff96c3cf6210e207bfddd4013123</sys_data_policy>
+        <sys_id>9629f3d6c3cf6210e207bfddd4013131</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>u_lane</sys_name>
+        <sys_package display_value="Car Wash" source="x_9392_car_wash">05c1e278c3032210e207bfddd40131e7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Car Wash">05c1e278c3032210e207bfddd40131e7</sys_scope>
+        <sys_update_name>sys_data_policy_rule_9629f3d6c3cf6210e207bfddd4013131</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-01 17:53:38</sys_updated_on>
+        <table>x_9392_car_wash_car_wash_request</table>
+    </sys_data_policy_rule>
+</record_update>

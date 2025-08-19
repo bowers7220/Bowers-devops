@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="0eb7dcedc3c3e210e207bfddd401319a" label="Car wash lane" max_length="40" name="x_9392_car_wash_car_wash_lane" type="collection">
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Retired" sequence="300" value="retired"/>
+                <element inactive_on_update="false" label="Active" sequence="100" value="active"/>
+                <element inactive_on_update="false" label="Under maintenance" sequence="200" value="under_maintenance"/>
+            </choice>
+        </element>
+        <element label="Compact" max_length="40" name="compact" type="boolean"/>
+        <element label="Medium" max_length="40" name="medium" type="boolean"/>
+        <element display="true" label="Lane number" max_length="40" name="lane_number" type="integer"/>
+        <element label="Large" max_length="40" name="large" type="boolean"/>
+    </element>
+</database>
